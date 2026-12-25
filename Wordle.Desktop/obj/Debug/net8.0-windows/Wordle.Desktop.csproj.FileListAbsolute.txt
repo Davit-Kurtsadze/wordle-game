@@ -1,0 +1,38 @@
+C:\Users\Dato\Desktop\wordle\wordlee\Wordle.Desktop\bin\Debug\net8.0-windows\Wordle.Desktop.exe
+C:\Users\Dato\Desktop\wordle\wordlee\Wordle.Desktop\bin\Debug\net8.0-windows\Wordle.Desktop.deps.json
+C:\Users\Dato\Desktop\wordle\wordlee\Wordle.Desktop\bin\Debug\net8.0-windows\Wordle.Desktop.runtimeconfig.json
+C:\Users\Dato\Desktop\wordle\wordlee\Wordle.Desktop\bin\Debug\net8.0-windows\Wordle.Desktop.dll
+C:\Users\Dato\Desktop\wordle\wordlee\Wordle.Desktop\bin\Debug\net8.0-windows\Wordle.Desktop.pdb
+C:\Users\Dato\Desktop\wordle\wordlee\Wordle.Desktop\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+C:\Users\Dato\Desktop\wordle\wordlee\Wordle.Desktop\obj\Debug\net8.0-windows\Wordle.Desktop.csproj.AssemblyReference.cache
+C:\Users\Dato\Desktop\wordle\wordlee\Wordle.Desktop\obj\Debug\net8.0-windows\Wordle.Desktop.Form1.resources
+C:\Users\Dato\Desktop\wordle\wordlee\Wordle.Desktop\obj\Debug\net8.0-windows\Wordle.Desktop.csproj.GenerateResource.cache
+C:\Users\Dato\Desktop\wordle\wordlee\Wordle.Desktop\obj\Debug\net8.0-windows\Wordle.Desktop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dato\Desktop\wordle\wordlee\Wordle.Desktop\obj\Debug\net8.0-windows\Wordle.Desktop.AssemblyInfoInputs.cache
+C:\Users\Dato\Desktop\wordle\wordlee\Wordle.Desktop\obj\Debug\net8.0-windows\Wordle.Desktop.AssemblyInfo.cs
+C:\Users\Dato\Desktop\wordle\wordlee\Wordle.Desktop\obj\Debug\net8.0-windows\Wordle.Desktop.csproj.CoreCompileInputs.cache
+C:\Users\Dato\Desktop\wordle\wordlee\Wordle.Desktop\obj\Debug\net8.0-windows\Wordle.D.CE7CCDA2.Up2Date
+C:\Users\Dato\Desktop\wordle\wordlee\Wordle.Desktop\obj\Debug\net8.0-windows\Wordle.Desktop.dll
+C:\Users\Dato\Desktop\wordle\wordlee\Wordle.Desktop\obj\Debug\net8.0-windows\refint\Wordle.Desktop.dll
+C:\Users\Dato\Desktop\wordle\wordlee\Wordle.Desktop\obj\Debug\net8.0-windows\Wordle.Desktop.pdb
+C:\Users\Dato\Desktop\wordle\wordlee\Wordle.Desktop\obj\Debug\net8.0-windows\Wordle.Desktop.genruntimeconfig.cache
+C:\Users\Dato\Desktop\wordle\wordlee\Wordle.Desktop\obj\Debug\net8.0-windows\ref\Wordle.Desktop.dll
+C:\Users\Dato\Desktop\WCF, WEB API\wordle\wordlee\Wordle.Desktop\bin\Debug\net8.0-windows\Wordle.Desktop.exe
+C:\Users\Dato\Desktop\WCF, WEB API\wordle\wordlee\Wordle.Desktop\bin\Debug\net8.0-windows\Wordle.Desktop.deps.json
+C:\Users\Dato\Desktop\WCF, WEB API\wordle\wordlee\Wordle.Desktop\bin\Debug\net8.0-windows\Wordle.Desktop.runtimeconfig.json
+C:\Users\Dato\Desktop\WCF, WEB API\wordle\wordlee\Wordle.Desktop\bin\Debug\net8.0-windows\Wordle.Desktop.dll
+C:\Users\Dato\Desktop\WCF, WEB API\wordle\wordlee\Wordle.Desktop\bin\Debug\net8.0-windows\Wordle.Desktop.pdb
+C:\Users\Dato\Desktop\WCF, WEB API\wordle\wordlee\Wordle.Desktop\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+C:\Users\Dato\Desktop\WCF, WEB API\wordle\wordlee\Wordle.Desktop\obj\Debug\net8.0-windows\Wordle.Desktop.csproj.AssemblyReference.cache
+C:\Users\Dato\Desktop\WCF, WEB API\wordle\wordlee\Wordle.Desktop\obj\Debug\net8.0-windows\Wordle.Desktop.Form1.resources
+C:\Users\Dato\Desktop\WCF, WEB API\wordle\wordlee\Wordle.Desktop\obj\Debug\net8.0-windows\Wordle.Desktop.csproj.GenerateResource.cache
+C:\Users\Dato\Desktop\WCF, WEB API\wordle\wordlee\Wordle.Desktop\obj\Debug\net8.0-windows\Wordle.Desktop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dato\Desktop\WCF, WEB API\wordle\wordlee\Wordle.Desktop\obj\Debug\net8.0-windows\Wordle.Desktop.AssemblyInfoInputs.cache
+C:\Users\Dato\Desktop\WCF, WEB API\wordle\wordlee\Wordle.Desktop\obj\Debug\net8.0-windows\Wordle.Desktop.AssemblyInfo.cs
+C:\Users\Dato\Desktop\WCF, WEB API\wordle\wordlee\Wordle.Desktop\obj\Debug\net8.0-windows\Wordle.Desktop.csproj.CoreCompileInputs.cache
+C:\Users\Dato\Desktop\WCF, WEB API\wordle\wordlee\Wordle.Desktop\obj\Debug\net8.0-windows\Wordle.D.CE7CCDA2.Up2Date
+C:\Users\Dato\Desktop\WCF, WEB API\wordle\wordlee\Wordle.Desktop\obj\Debug\net8.0-windows\Wordle.Desktop.dll
+C:\Users\Dato\Desktop\WCF, WEB API\wordle\wordlee\Wordle.Desktop\obj\Debug\net8.0-windows\refint\Wordle.Desktop.dll
+C:\Users\Dato\Desktop\WCF, WEB API\wordle\wordlee\Wordle.Desktop\obj\Debug\net8.0-windows\Wordle.Desktop.pdb
+C:\Users\Dato\Desktop\WCF, WEB API\wordle\wordlee\Wordle.Desktop\obj\Debug\net8.0-windows\Wordle.Desktop.genruntimeconfig.cache
+C:\Users\Dato\Desktop\WCF, WEB API\wordle\wordlee\Wordle.Desktop\obj\Debug\net8.0-windows\ref\Wordle.Desktop.dll

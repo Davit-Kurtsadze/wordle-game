@@ -1,0 +1,485 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{629D21BE-0B3B-4B22-87A0-6E09CB333125}|Wordle.Infrastructure\\Wordle.Infrastructure.csproj|c:\\users\\dato\\desktop\\wcf, web api\\wordle\\wordlee\\wordle.infrastructure\\services\\gameservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{629D21BE-0B3B-4B22-87A0-6E09CB333125}|Wordle.Infrastructure\\Wordle.Infrastructure.csproj|solutionrelative:wordle.infrastructure\\services\\gameservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{629D21BE-0B3B-4B22-87A0-6E09CB333125}|Wordle.Infrastructure\\Wordle.Infrastructure.csproj|c:\\users\\dato\\desktop\\wcf, web api\\wordle\\wordlee\\wordle.infrastructure\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{629D21BE-0B3B-4B22-87A0-6E09CB333125}|Wordle.Infrastructure\\Wordle.Infrastructure.csproj|solutionrelative:wordle.infrastructure\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2062C17-2DAD-4D62-857D-31BD3A712D98}|wordlee\\wordlee.csproj|c:\\users\\dato\\desktop\\wcf, web api\\wordle\\wordlee\\wordlee\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E2062C17-2DAD-4D62-857D-31BD3A712D98}|wordlee\\wordlee.csproj|solutionrelative:wordlee\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2062C17-2DAD-4D62-857D-31BD3A712D98}|wordlee\\wordlee.csproj|c:\\users\\dato\\desktop\\wcf, web api\\wordle\\wordlee\\wordlee\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2062C17-2DAD-4D62-857D-31BD3A712D98}|wordlee\\wordlee.csproj|solutionrelative:wordlee\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2062C17-2DAD-4D62-857D-31BD3A712D98}|wordlee\\wordlee.csproj|c:\\users\\dato\\desktop\\wcf, web api\\wordle\\wordlee\\wordlee\\controllers\\gamescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2062C17-2DAD-4D62-857D-31BD3A712D98}|wordlee\\wordlee.csproj|solutionrelative:wordlee\\controllers\\gamescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2062C17-2DAD-4D62-857D-31BD3A712D98}|wordlee\\wordlee.csproj|c:\\users\\dato\\desktop\\wcf, web api\\wordle\\wordlee\\wordlee\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2062C17-2DAD-4D62-857D-31BD3A712D98}|wordlee\\wordlee.csproj|solutionrelative:wordlee\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{629D21BE-0B3B-4B22-87A0-6E09CB333125}|Wordle.Infrastructure\\Wordle.Infrastructure.csproj|c:\\users\\dato\\desktop\\wcf, web api\\wordle\\wordlee\\wordle.infrastructure\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{629D21BE-0B3B-4B22-87A0-6E09CB333125}|Wordle.Infrastructure\\Wordle.Infrastructure.csproj|solutionrelative:wordle.infrastructure\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{629D21BE-0B3B-4B22-87A0-6E09CB333125}|Wordle.Infrastructure\\Wordle.Infrastructure.csproj|c:\\users\\dato\\desktop\\wcf, web api\\wordle\\wordlee\\wordle.infrastructure\\migrations\\20260602150739_addusersandstatistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{629D21BE-0B3B-4B22-87A0-6E09CB333125}|Wordle.Infrastructure\\Wordle.Infrastructure.csproj|solutionrelative:wordle.infrastructure\\migrations\\20260602150739_addusersandstatistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{629D21BE-0B3B-4B22-87A0-6E09CB333125}|Wordle.Infrastructure\\Wordle.Infrastructure.csproj|c:\\users\\dato\\desktop\\wcf, web api\\wordle\\wordlee\\wordle.infrastructure\\migrations\\20260602123456_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{629D21BE-0B3B-4B22-87A0-6E09CB333125}|Wordle.Infrastructure\\Wordle.Infrastructure.csproj|solutionrelative:wordle.infrastructure\\migrations\\20260602123456_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{629D21BE-0B3B-4B22-87A0-6E09CB333125}|Wordle.Infrastructure\\Wordle.Infrastructure.csproj|c:\\users\\dato\\desktop\\wcf, web api\\wordle\\wordlee\\wordle.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{629D21BE-0B3B-4B22-87A0-6E09CB333125}|Wordle.Infrastructure\\Wordle.Infrastructure.csproj|solutionrelative:wordle.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{629D21BE-0B3B-4B22-87A0-6E09CB333125}|Wordle.Infrastructure\\Wordle.Infrastructure.csproj|c:\\users\\dato\\desktop\\wcf, web api\\wordle\\wordlee\\wordle.infrastructure\\wordle.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{629D21BE-0B3B-4B22-87A0-6E09CB333125}|Wordle.Infrastructure\\Wordle.Infrastructure.csproj|solutionrelative:wordle.infrastructure\\wordle.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CDDD01-EC8F-4546-B885-D545B14F7DEF}|Wordle.Domain\\Wordle.Domain.csproj|c:\\users\\dato\\desktop\\wcf, web api\\wordle\\wordlee\\wordle.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34CDDD01-EC8F-4546-B885-D545B14F7DEF}|Wordle.Domain\\Wordle.Domain.csproj|solutionrelative:wordle.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CDDD01-EC8F-4546-B885-D545B14F7DEF}|Wordle.Domain\\Wordle.Domain.csproj|c:\\users\\dato\\desktop\\wcf, web api\\wordle\\wordlee\\wordle.domain\\entities\\statistic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34CDDD01-EC8F-4546-B885-D545B14F7DEF}|Wordle.Domain\\Wordle.Domain.csproj|solutionrelative:wordle.domain\\entities\\statistic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CDDD01-EC8F-4546-B885-D545B14F7DEF}|Wordle.Domain\\Wordle.Domain.csproj|c:\\users\\dato\\desktop\\wcf, web api\\wordle\\wordlee\\wordle.domain\\entities\\guess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34CDDD01-EC8F-4546-B885-D545B14F7DEF}|Wordle.Domain\\Wordle.Domain.csproj|solutionrelative:wordle.domain\\entities\\guess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CDDD01-EC8F-4546-B885-D545B14F7DEF}|Wordle.Domain\\Wordle.Domain.csproj|c:\\users\\dato\\desktop\\wcf, web api\\wordle\\wordlee\\wordle.domain\\entities\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34CDDD01-EC8F-4546-B885-D545B14F7DEF}|Wordle.Domain\\Wordle.Domain.csproj|solutionrelative:wordle.domain\\entities\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{163FB6FE-9C6F-4752-8F4A-2BC72A448777}|Wordle.Desktop\\Wordle.Desktop.csproj|c:\\users\\dato\\desktop\\wcf, web api\\wordle\\wordlee\\wordle.desktop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{163FB6FE-9C6F-4752-8F4A-2BC72A448777}|Wordle.Desktop\\Wordle.Desktop.csproj|solutionrelative:wordle.desktop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{163FB6FE-9C6F-4752-8F4A-2BC72A448777}|Wordle.Desktop\\Wordle.Desktop.csproj|c:\\users\\dato\\desktop\\wcf, web api\\wordle\\wordlee\\wordle.desktop\\models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{163FB6FE-9C6F-4752-8F4A-2BC72A448777}|Wordle.Desktop\\Wordle.Desktop.csproj|solutionrelative:wordle.desktop\\models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61E143DF-5767-4237-9A2B-5E4C082D8F1D}|Wordle.Application\\Wordle.Application.csproj|c:\\users\\dato\\desktop\\wcf, web api\\wordle\\wordlee\\wordle.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61E143DF-5767-4237-9A2B-5E4C082D8F1D}|Wordle.Application\\Wordle.Application.csproj|solutionrelative:wordle.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61E143DF-5767-4237-9A2B-5E4C082D8F1D}|Wordle.Application\\Wordle.Application.csproj|c:\\users\\dato\\desktop\\wcf, web api\\wordle\\wordlee\\wordle.application\\interfaces\\igameservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61E143DF-5767-4237-9A2B-5E4C082D8F1D}|Wordle.Application\\Wordle.Application.csproj|solutionrelative:wordle.application\\interfaces\\igameservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61E143DF-5767-4237-9A2B-5E4C082D8F1D}|Wordle.Application\\Wordle.Application.csproj|c:\\users\\dato\\desktop\\wcf, web api\\wordle\\wordlee\\wordle.application\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61E143DF-5767-4237-9A2B-5E4C082D8F1D}|Wordle.Application\\Wordle.Application.csproj|solutionrelative:wordle.application\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61E143DF-5767-4237-9A2B-5E4C082D8F1D}|Wordle.Application\\Wordle.Application.csproj|c:\\users\\dato\\desktop\\wcf, web api\\wordle\\wordlee\\wordle.application\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61E143DF-5767-4237-9A2B-5E4C082D8F1D}|Wordle.Application\\Wordle.Application.csproj|solutionrelative:wordle.application\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61E143DF-5767-4237-9A2B-5E4C082D8F1D}|Wordle.Application\\Wordle.Application.csproj|c:\\users\\dato\\desktop\\wcf, web api\\wordle\\wordlee\\wordle.application\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61E143DF-5767-4237-9A2B-5E4C082D8F1D}|Wordle.Application\\Wordle.Application.csproj|solutionrelative:wordle.application\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61E143DF-5767-4237-9A2B-5E4C082D8F1D}|Wordle.Application\\Wordle.Application.csproj|c:\\users\\dato\\desktop\\wcf, web api\\wordle\\wordlee\\wordle.application\\dtos\\guessrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61E143DF-5767-4237-9A2B-5E4C082D8F1D}|Wordle.Application\\Wordle.Application.csproj|solutionrelative:wordle.application\\dtos\\guessrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{163FB6FE-9C6F-4752-8F4A-2BC72A448777}|Wordle.Desktop\\Wordle.Desktop.csproj|c:\\users\\dato\\desktop\\wcf, web api\\wordle\\wordlee\\wordle.desktop\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{163FB6FE-9C6F-4752-8F4A-2BC72A448777}|Wordle.Desktop\\Wordle.Desktop.csproj|solutionrelative:wordle.desktop\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{163FB6FE-9C6F-4752-8F4A-2BC72A448777}|Wordle.Desktop\\Wordle.Desktop.csproj|c:\\users\\dato\\desktop\\wcf, web api\\wordle\\wordlee\\wordle.desktop\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{163FB6FE-9C6F-4752-8F4A-2BC72A448777}|Wordle.Desktop\\Wordle.Desktop.csproj|solutionrelative:wordle.desktop\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{163FB6FE-9C6F-4752-8F4A-2BC72A448777}|Wordle.Desktop\\Wordle.Desktop.csproj|C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\wordle.desktop\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{163FB6FE-9C6F-4752-8F4A-2BC72A448777}|Wordle.Desktop\\Wordle.Desktop.csproj|solutionrelative:wordle.desktop\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CDDD01-EC8F-4546-B885-D545B14F7DEF}|Wordle.Domain\\Wordle.Domain.csproj|c:\\users\\dato\\desktop\\wcf, web api\\wordle\\wordlee\\wordle.domain\\wordle.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{34CDDD01-EC8F-4546-B885-D545B14F7DEF}|Wordle.Domain\\Wordle.Domain.csproj|solutionrelative:wordle.domain\\wordle.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 283,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Infrastructure\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Wordle.Infrastructure\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Infrastructure\\Services\\AuthService.cs",
+              "RelativeToolTip": "Wordle.Infrastructure\\Services\\AuthService.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwFIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T15:15:38.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GameService.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Infrastructure\\Services\\GameService.cs",
+              "RelativeDocumentMoniker": "Wordle.Infrastructure\\Services\\GameService.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Infrastructure\\Services\\GameService.cs",
+              "RelativeToolTip": "Wordle.Infrastructure\\Services\\GameService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAADoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T16:20:40.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\wordlee\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "wordlee\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\wordlee\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "wordlee\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T15:25:53.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GamesController.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\wordlee\\Controllers\\GamesController.cs",
+              "RelativeDocumentMoniker": "wordlee\\Controllers\\GamesController.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\wordlee\\Controllers\\GamesController.cs",
+              "RelativeToolTip": "wordlee\\Controllers\\GamesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T16:22:02.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\wordlee\\Program.cs",
+              "RelativeDocumentMoniker": "wordlee\\Program.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\wordlee\\Program.cs",
+              "RelativeToolTip": "wordlee\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T15:48:53.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\wordlee\\appsettings.json",
+              "RelativeDocumentMoniker": "wordlee\\appsettings.json",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\wordlee\\appsettings.json",
+              "RelativeToolTip": "wordlee\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-27T15:48:17.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Infrastructure\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Wordle.Infrastructure\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Infrastructure\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeToolTip": "Wordle.Infrastructure\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T07:43:23.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20260602150739_AddUsersAndStatistics.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Infrastructure\\Migrations\\20260602150739_AddUsersAndStatistics.cs",
+              "RelativeDocumentMoniker": "Wordle.Infrastructure\\Migrations\\20260602150739_AddUsersAndStatistics.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Infrastructure\\Migrations\\20260602150739_AddUsersAndStatistics.cs",
+              "RelativeToolTip": "Wordle.Infrastructure\\Migrations\\20260602150739_AddUsersAndStatistics.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T15:07:40.124Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20260602123456_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Infrastructure\\Migrations\\20260602123456_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Wordle.Infrastructure\\Migrations\\20260602123456_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Infrastructure\\Migrations\\20260602123456_InitialCreate.cs",
+              "RelativeToolTip": "Wordle.Infrastructure\\Migrations\\20260602123456_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T12:34:56.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Wordle.Infrastructure\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Wordle.Infrastructure\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T15:45:54.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Wordle.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Infrastructure\\Wordle.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "Wordle.Infrastructure\\Wordle.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Infrastructure\\Wordle.Infrastructure.csproj",
+              "RelativeToolTip": "Wordle.Infrastructure\\Wordle.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-02T12:27:22.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "Wordle.Domain\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Domain\\Entities\\User.cs",
+              "RelativeToolTip": "Wordle.Domain\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T12:38:56.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Statistic.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Domain\\Entities\\Statistic.cs",
+              "RelativeDocumentMoniker": "Wordle.Domain\\Entities\\Statistic.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Domain\\Entities\\Statistic.cs",
+              "RelativeToolTip": "Wordle.Domain\\Entities\\Statistic.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T12:39:26.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Guess.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Domain\\Entities\\Guess.cs",
+              "RelativeDocumentMoniker": "Wordle.Domain\\Entities\\Guess.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Domain\\Entities\\Guess.cs",
+              "RelativeToolTip": "Wordle.Domain\\Entities\\Guess.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T15:24:44.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Game.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Domain\\Entities\\Game.cs",
+              "RelativeDocumentMoniker": "Wordle.Domain\\Entities\\Game.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Domain\\Entities\\Game.cs",
+              "RelativeToolTip": "Wordle.Domain\\Entities\\Game.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T15:23:57.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Desktop\\Program.cs",
+              "RelativeDocumentMoniker": "Wordle.Desktop\\Program.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Desktop\\Program.cs",
+              "RelativeToolTip": "Wordle.Desktop\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T07:45:29.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Models.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Desktop\\Models.cs",
+              "RelativeDocumentMoniker": "Wordle.Desktop\\Models.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Desktop\\Models.cs",
+              "RelativeToolTip": "Wordle.Desktop\\Models.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T19:36:05.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Application\\Class1.cs",
+              "RelativeDocumentMoniker": "Wordle.Application\\Class1.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Application\\Class1.cs",
+              "RelativeToolTip": "Wordle.Application\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T19:58:37.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IGameService.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Application\\Interfaces\\IGameService.cs",
+              "RelativeDocumentMoniker": "Wordle.Application\\Interfaces\\IGameService.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Application\\Interfaces\\IGameService.cs",
+              "RelativeToolTip": "Wordle.Application\\Interfaces\\IGameService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T16:17:29.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Application\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "Wordle.Application\\Interfaces\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Application\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "Wordle.Application\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T15:15:03.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Application\\DTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "Wordle.Application\\DTOs\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Application\\DTOs\\LoginDto.cs",
+              "RelativeToolTip": "Wordle.Application\\DTOs\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T15:05:56.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Application\\DTOs\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "Wordle.Application\\DTOs\\RegisterDto.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Application\\DTOs\\RegisterDto.cs",
+              "RelativeToolTip": "Wordle.Application\\DTOs\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T15:05:25.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "GuessRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Application\\DTOs\\GuessRequestDto.cs",
+              "RelativeDocumentMoniker": "Wordle.Application\\DTOs\\GuessRequestDto.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Application\\DTOs\\GuessRequestDto.cs",
+              "RelativeToolTip": "Wordle.Application\\DTOs\\GuessRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T16:18:57.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Desktop\\Form1.cs",
+              "RelativeDocumentMoniker": "Wordle.Desktop\\Form1.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Desktop\\Form1.cs",
+              "RelativeToolTip": "Wordle.Desktop\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T19:41:54.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Desktop\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Wordle.Desktop\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Desktop\\Form1.Designer.cs",
+              "RelativeToolTip": "Wordle.Desktop\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T19:38:14.514Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Desktop\\Form1.cs",
+              "RelativeDocumentMoniker": "Wordle.Desktop\\Form1.cs",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Desktop\\Form1.cs [Design]",
+              "RelativeToolTip": "Wordle.Desktop\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T19:41:44.662Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Wordle.Domain.csproj",
+              "DocumentMoniker": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Domain\\Wordle.Domain.csproj",
+              "RelativeDocumentMoniker": "Wordle.Domain\\Wordle.Domain.csproj",
+              "ToolTip": "C:\\Users\\Dato\\Desktop\\WCF, WEB API\\wordle\\wordlee\\Wordle.Domain\\Wordle.Domain.csproj",
+              "RelativeToolTip": "Wordle.Domain\\Wordle.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-02T20:07:20.535Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

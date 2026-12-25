@@ -1,0 +1,57 @@
+C:\Users\lab322_student13\Desktop\wordle\wordlee\Wordle.Infrastructure\bin\Debug\net8.0\Wordle.Infrastructure.deps.json
+C:\Users\lab322_student13\Desktop\wordle\wordlee\Wordle.Infrastructure\bin\Debug\net8.0\Wordle.Infrastructure.runtimeconfig.json
+C:\Users\lab322_student13\Desktop\wordle\wordlee\Wordle.Infrastructure\bin\Debug\net8.0\Wordle.Infrastructure.dll
+C:\Users\lab322_student13\Desktop\wordle\wordlee\Wordle.Infrastructure\bin\Debug\net8.0\Wordle.Infrastructure.pdb
+C:\Users\lab322_student13\Desktop\wordle\wordlee\Wordle.Infrastructure\bin\Debug\net8.0\Wordle.Application.dll
+C:\Users\lab322_student13\Desktop\wordle\wordlee\Wordle.Infrastructure\bin\Debug\net8.0\Wordle.Domain.dll
+C:\Users\lab322_student13\Desktop\wordle\wordlee\Wordle.Infrastructure\bin\Debug\net8.0\Wordle.Application.pdb
+C:\Users\lab322_student13\Desktop\wordle\wordlee\Wordle.Infrastructure\bin\Debug\net8.0\Wordle.Domain.pdb
+C:\Users\lab322_student13\Desktop\wordle\wordlee\Wordle.Infrastructure\obj\Debug\net8.0\Wordle.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\lab322_student13\Desktop\wordle\wordlee\Wordle.Infrastructure\obj\Debug\net8.0\Wordle.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lab322_student13\Desktop\wordle\wordlee\Wordle.Infrastructure\obj\Debug\net8.0\Wordle.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\lab322_student13\Desktop\wordle\wordlee\Wordle.Infrastructure\obj\Debug\net8.0\Wordle.Infrastructure.AssemblyInfo.cs
+C:\Users\lab322_student13\Desktop\wordle\wordlee\Wordle.Infrastructure\obj\Debug\net8.0\Wordle.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\lab322_student13\Desktop\wordle\wordlee\Wordle.Infrastructure\obj\Debug\net8.0\Wordle.I.72D22F01.Up2Date
+C:\Users\lab322_student13\Desktop\wordle\wordlee\Wordle.Infrastructure\obj\Debug\net8.0\Wordle.Infrastructure.dll
+C:\Users\lab322_student13\Desktop\wordle\wordlee\Wordle.Infrastructure\obj\Debug\net8.0\refint\Wordle.Infrastructure.dll
+C:\Users\lab322_student13\Desktop\wordle\wordlee\Wordle.Infrastructure\obj\Debug\net8.0\Wordle.Infrastructure.pdb
+C:\Users\lab322_student13\Desktop\wordle\wordlee\Wordle.Infrastructure\obj\Debug\net8.0\Wordle.Infrastructure.genruntimeconfig.cache
+C:\Users\lab322_student13\Desktop\wordle\wordlee\Wordle.Infrastructure\obj\Debug\net8.0\ref\Wordle.Infrastructure.dll
+C:\Users\Dato\Desktop\wordle\wordlee\Wordle.Infrastructure\bin\Debug\net8.0\Wordle.Infrastructure.deps.json
+C:\Users\Dato\Desktop\wordle\wordlee\Wordle.Infrastructure\bin\Debug\net8.0\Wordle.Infrastructure.runtimeconfig.json
+C:\Users\Dato\Desktop\wordle\wordlee\Wordle.Infrastructure\bin\Debug\net8.0\Wordle.Infrastructure.dll
+C:\Users\Dato\Desktop\wordle\wordlee\Wordle.Infrastructure\bin\Debug\net8.0\Wordle.Infrastructure.pdb
+C:\Users\Dato\Desktop\wordle\wordlee\Wordle.Infrastructure\bin\Debug\net8.0\Wordle.Application.dll
+C:\Users\Dato\Desktop\wordle\wordlee\Wordle.Infrastructure\bin\Debug\net8.0\Wordle.Domain.dll
+C:\Users\Dato\Desktop\wordle\wordlee\Wordle.Infrastructure\bin\Debug\net8.0\Wordle.Application.pdb
+C:\Users\Dato\Desktop\wordle\wordlee\Wordle.Infrastructure\bin\Debug\net8.0\Wordle.Domain.pdb
+C:\Users\Dato\Desktop\wordle\wordlee\Wordle.Infrastructure\obj\Debug\net8.0\Wordle.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Dato\Desktop\wordle\wordlee\Wordle.Infrastructure\obj\Debug\net8.0\Wordle.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dato\Desktop\wordle\wordlee\Wordle.Infrastructure\obj\Debug\net8.0\Wordle.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Dato\Desktop\wordle\wordlee\Wordle.Infrastructure\obj\Debug\net8.0\Wordle.Infrastructure.AssemblyInfo.cs
+C:\Users\Dato\Desktop\wordle\wordlee\Wordle.Infrastructure\obj\Debug\net8.0\Wordle.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Dato\Desktop\wordle\wordlee\Wordle.Infrastructure\obj\Debug\net8.0\Wordle.I.72D22F01.Up2Date
+C:\Users\Dato\Desktop\wordle\wordlee\Wordle.Infrastructure\obj\Debug\net8.0\Wordle.Infrastructure.dll
+C:\Users\Dato\Desktop\wordle\wordlee\Wordle.Infrastructure\obj\Debug\net8.0\refint\Wordle.Infrastructure.dll
+C:\Users\Dato\Desktop\wordle\wordlee\Wordle.Infrastructure\obj\Debug\net8.0\Wordle.Infrastructure.pdb
+C:\Users\Dato\Desktop\wordle\wordlee\Wordle.Infrastructure\obj\Debug\net8.0\Wordle.Infrastructure.genruntimeconfig.cache
+C:\Users\Dato\Desktop\wordle\wordlee\Wordle.Infrastructure\obj\Debug\net8.0\ref\Wordle.Infrastructure.dll
+C:\Users\Dato\Desktop\WCF, WEB API\wordle\wordlee\Wordle.Infrastructure\bin\Debug\net8.0\Wordle.Infrastructure.deps.json
+C:\Users\Dato\Desktop\WCF, WEB API\wordle\wordlee\Wordle.Infrastructure\bin\Debug\net8.0\Wordle.Infrastructure.runtimeconfig.json
+C:\Users\Dato\Desktop\WCF, WEB API\wordle\wordlee\Wordle.Infrastructure\bin\Debug\net8.0\Wordle.Infrastructure.dll
+C:\Users\Dato\Desktop\WCF, WEB API\wordle\wordlee\Wordle.Infrastructure\bin\Debug\net8.0\Wordle.Infrastructure.pdb
+C:\Users\Dato\Desktop\WCF, WEB API\wordle\wordlee\Wordle.Infrastructure\bin\Debug\net8.0\Wordle.Application.dll
+C:\Users\Dato\Desktop\WCF, WEB API\wordle\wordlee\Wordle.Infrastructure\bin\Debug\net8.0\Wordle.Domain.dll
+C:\Users\Dato\Desktop\WCF, WEB API\wordle\wordlee\Wordle.Infrastructure\bin\Debug\net8.0\Wordle.Application.pdb
+C:\Users\Dato\Desktop\WCF, WEB API\wordle\wordlee\Wordle.Infrastructure\bin\Debug\net8.0\Wordle.Domain.pdb
+C:\Users\Dato\Desktop\WCF, WEB API\wordle\wordlee\Wordle.Infrastructure\obj\Debug\net8.0\Wordle.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Dato\Desktop\WCF, WEB API\wordle\wordlee\Wordle.Infrastructure\obj\Debug\net8.0\Wordle.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dato\Desktop\WCF, WEB API\wordle\wordlee\Wordle.Infrastructure\obj\Debug\net8.0\Wordle.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Dato\Desktop\WCF, WEB API\wordle\wordlee\Wordle.Infrastructure\obj\Debug\net8.0\Wordle.Infrastructure.AssemblyInfo.cs
+C:\Users\Dato\Desktop\WCF, WEB API\wordle\wordlee\Wordle.Infrastructure\obj\Debug\net8.0\Wordle.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Dato\Desktop\WCF, WEB API\wordle\wordlee\Wordle.Infrastructure\obj\Debug\net8.0\Wordle.I.72D22F01.Up2Date
+C:\Users\Dato\Desktop\WCF, WEB API\wordle\wordlee\Wordle.Infrastructure\obj\Debug\net8.0\Wordle.Infrastructure.dll
+C:\Users\Dato\Desktop\WCF, WEB API\wordle\wordlee\Wordle.Infrastructure\obj\Debug\net8.0\refint\Wordle.Infrastructure.dll
+C:\Users\Dato\Desktop\WCF, WEB API\wordle\wordlee\Wordle.Infrastructure\obj\Debug\net8.0\Wordle.Infrastructure.pdb
+C:\Users\Dato\Desktop\WCF, WEB API\wordle\wordlee\Wordle.Infrastructure\obj\Debug\net8.0\Wordle.Infrastructure.genruntimeconfig.cache
+C:\Users\Dato\Desktop\WCF, WEB API\wordle\wordlee\Wordle.Infrastructure\obj\Debug\net8.0\ref\Wordle.Infrastructure.dll

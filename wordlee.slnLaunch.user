@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "wordlee\\wordlee.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Wordle.Desktop\\Wordle.Desktop.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

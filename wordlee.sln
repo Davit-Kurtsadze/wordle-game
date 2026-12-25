@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "wordlee", "wordlee\wordlee.csproj", "{E2062C17-2DAD-4D62-857D-31BD3A712D98}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Wordle.Domain", "Wordle.Domain\Wordle.Domain.csproj", "{34CDDD01-EC8F-4546-B885-D545B14F7DEF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Wordle.Application", "Wordle.Application\Wordle.Application.csproj", "{61E143DF-5767-4237-9A2B-5E4C082D8F1D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Wordle.Infrastructure", "Wordle.Infrastructure\Wordle.Infrastructure.csproj", "{629D21BE-0B3B-4B22-87A0-6E09CB333125}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Wordle.Desktop", "Wordle.Desktop\Wordle.Desktop.csproj", "{163FB6FE-9C6F-4752-8F4A-2BC72A448777}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E2062C17-2DAD-4D62-857D-31BD3A712D98}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E2062C17-2DAD-4D62-857D-31BD3A712D98}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E2062C17-2DAD-4D62-857D-31BD3A712D98}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E2062C17-2DAD-4D62-857D-31BD3A712D98}.Release|Any CPU.Build.0 = Release|Any CPU
+		{34CDDD01-EC8F-4546-B885-D545B14F7DEF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{34CDDD01-EC8F-4546-B885-D545B14F7DEF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{34CDDD01-EC8F-4546-B885-D545B14F7DEF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{34CDDD01-EC8F-4546-B885-D545B14F7DEF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{61E143DF-5767-4237-9A2B-5E4C082D8F1D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{61E143DF-5767-4237-9A2B-5E4C082D8F1D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{61E143DF-5767-4237-9A2B-5E4C082D8F1D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{61E143DF-5767-4237-9A2B-5E4C082D8F1D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{629D21BE-0B3B-4B22-87A0-6E09CB333125}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{629D21BE-0B3B-4B22-87A0-6E09CB333125}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{629D21BE-0B3B-4B22-87A0-6E09CB333125}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{629D21BE-0B3B-4B22-87A0-6E09CB333125}.Release|Any CPU.Build.0 = Release|Any CPU
+		{163FB6FE-9C6F-4752-8F4A-2BC72A448777}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{163FB6FE-9C6F-4752-8F4A-2BC72A448777}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{163FB6FE-9C6F-4752-8F4A-2BC72A448777}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{163FB6FE-9C6F-4752-8F4A-2BC72A448777}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A0A77D71-2C2B-47B1-90C7-F66B440140FC}
+	EndGlobalSection
+EndGlobal
